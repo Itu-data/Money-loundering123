@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Attractions | Lesotho – Kingdom in the Sky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .attractions-page { background: var(--paper); padding: 90px 48px; }
+    .attractions-page .section-inner { max-width: var(--max-w); margin: 0 auto; }
+    .attraction-entry {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+      padding: 70px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .attraction-entry:last-child { border-bottom: none; }
+    .attraction-entry.flip { direction: rtl; }
+    .attraction-entry.flip > * { direction: ltr; }
+    .attr-img {
+      width: 100%; height: 420px;
+      object-fit: cover;
+      box-shadow: var(--shadow-lg);
+      filter: saturate(0.85);
+      transition: filter 0.4s;
+    }
+    .attr-img:hover { filter: saturate(1); }
+    .attr-body {}
+    .attr-index {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.62rem; letter-spacing: 4px; text-transform: uppercase;
+      color: var(--copper); margin-bottom: 14px;
+    }
+    .attr-cat-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase;
+      background: var(--copper); color: var(--cream);
+      padding: 3px 10px; margin-bottom: 20px;
+    }
+    .attr-body h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700;
+      color: var(--ink); margin-bottom: 16px; line-height: 1.15;
+    }
+    .attr-rule { width: 36px; height: 1px; background: var(--copper); margin-bottom: 24px; }
+    .attr-body p {
+      font-family: var(--font-body);
+      font-size: 0.92rem; color: var(--stone); line-height: 1.88; margin-bottom: 14px;
+    }
+    .attr-meta-row {
+      display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px;
+    }
+    .attr-meta-tag {
+      font-family: var(--font-mono);
+      font-size: 0.6rem; letter-spacing: 1.5px; text-transform: uppercase;
+      padding: 7px 14px;
+      border: 1px solid var(--rule);
+      color: var(--stone);
+    }
+    @media (max-width: 900px) {
+      .attraction-entry { grid-template-columns: 1fr; gap: 32px; direction: ltr !important; }
+      .attr-img { height: 280px; }
+      .attractions-page { padding: 60px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-mark" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+        </svg>
+        <span>Lesotho</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span class="nav-num">01</span>Home</a></li>
+        <li><a href="stories.html"><span class="nav-num">02</span>Stories</a></li>
+        <li><a href="attractions.html" class="active"><span class="nav-num">03</span>Attractions</a></li>
+        <li><a href="tips.html"><span class="nav-num">04</span>Travel Tips</a></li>
+        <li><a href="gallery.html"><span class="nav-num">05</span>Gallery</a></li>
+      </ul>
+      <div class="nav-coord mono">29°S · 28°E</div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"><span class="nav-num">01</span>Home</a>
+    <a href="stories.html"><span class="nav-num">02</span>Stories</a>
+    <a href="attractions.html"><span class="nav-num">03</span>Attractions</a>
+    <a href="tips.html"><span class="nav-num">04</span>Travel Tips</a>
+    <a href="gallery.html"><span class="nav-num">05</span>Gallery</a>
+  </div>
+
+  <div class="page-hero">
+    <img src="images/Maluti moutains.webp" alt="Lesotho Attractions" class="page-hero-bg" />
+    <div class="page-hero-content">
+      <span class="ph-label">Discover Extraordinary Places</span>
+      <h1>Top Attractions</h1>
+    </div>
+  </div>
+
+  <section class="attractions-page">
+    <div class="section-inner">
+
+      <div class="attraction-entry fade-in">
+        <img src="images/Maletsunyane _fall.webp" alt="Maletsunyane Falls" class="attr-img" />
+        <div class="attr-body">
+          <span class="attr-index">01 / 06</span>
+          <span class="attr-cat-tag">Nature</span>
+          <h3>Maletsunyane Falls</h3>
+          <div class="attr-rule"></div>
+          <p>At 192 metres, Maletsunyane is one of Africa's highest single-drop waterfalls. Located near Semonkong — "Place of Smoke" — the mist rising from the gorge gives the village its evocative name.</p>
+          <p>For the adventurous, Semonkong Lodge operates the world's longest commercial abseil at 204 metres — straight down the face of the falls. Even watching from the rim is an experience that stays with you for a lifetime.</p>
+          <div class="attr-meta-row">
+            <span class="attr-meta-tag">📍 Semonkong District</span>
+            <span class="attr-meta-tag">🌊 192m Drop</span>
+            <span class="attr-meta-tag">🧗 Abseil Available</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="attraction-entry flip fade-in">
+        <img src="images/Sani -pass.jpg" alt="Sani Pass" class="attr-img" />
+        <div class="attr-body">
+          <span class="attr-index">02 / 06</span>
+          <span class="attr-cat-tag">Adventure</span>
+          <h3>Sani Pass</h3>
+          <div class="attr-rule"></div>
+          <p>Sani Pass is the most dramatic mountain pass in Southern Africa, climbing 9 kilometres of hairpin dirt roads from KwaZulu-Natal to the Lesotho highlands. At 2,874m, it marks the highest border crossing in Africa.</p>
+          <p>A 4x4 vehicle is essential. The ascent rewards with sweeping views of layered sandstone cliffs, plunging valleys, and — at the summit — the warmth of the Sani Mountain Lodge and a cup of tea with shepherds in traditional blankets.</p>
+          <div class="attr-meta-row">
+            <span class="attr-meta-tag">📍 Southern Border</span>
+            <span class="attr-meta-tag">🚗 4×4 Required</span>
+            <span class="attr-meta-tag">⛰ 2,874m Summit</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="attraction-entry fade-in">
+        <img src="images/Katse-dam.jpg" alt="Katse Dam" class="attr-img" />
+        <div class="attr-body">
+          <span class="attr-index">03 / 06</span>
+          <span class="attr-cat-tag">Engineering</span>
+          <h3>Katse Dam</h3>
+          <div class="attr-rule"></div>
+          <p>A feat of modern engineering nestled deep in the Lesotho highlands, Katse Dam is the largest dam in Africa south of the Sahara. Its 185-metre arch wall spans a narrow canyon with jaw-dropping precision.</p>
+          <p>Part of the Lesotho Highlands Water Project, the dam supplies water to South Africa's arid interior. Guided tours walk you across the curved wall itself — a vertiginous, unforgettable experience above the blue reservoir below.</p>
+          <div class="attr-meta-row">
+            <span class="attr-meta-tag">📍 Thaba-Tseka</span>
+            <span class="attr-meta-tag">🏗 185m Wall</span>
+            <span class="attr-meta-tag">🚌 Guided Tours</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="attraction-entry flip fade-in">
+        <img src="images/AfriSki.jpg" alt="Afriski Mountain Resort" class="attr-img" />
+        <div class="attr-body">
+          <span class="attr-index">04 / 06</span>
+          <span class="attr-cat-tag">Winter Sport</span>
+          <h3>Afriski Mountain Resort</h3>
+          <div class="attr-rule"></div>
+          <p>Africa's only ski resort south of Kilimanjaro sits at 3,222m in the Maluti Mountains. Between June and August, snow transforms this highland plateau into a surreal winter wonderland — a fact that consistently astonishes first-time visitors.</p>
+          <p>Afriski offers skiing, snowboarding, and tubing alongside luxury chalets and mountain restaurants. It is equal parts absurd and magnificent — skiing in Africa, surrounded by Basotho herders on horseback.</p>
+          <div class="attr-meta-row">
+            <span class="attr-meta-tag">📍 Maluti Mountains</span>
+            <span class="attr-meta-tag">❄️ Jun–Aug Season</span>
+            <span class="attr-meta-tag">🎿 3,222m Altitude</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="attraction-entry fade-in">
+        <img src="images/Thaba -Bosiu.jpg" alt="Thaba Bosiu" class="attr-img" />
+        <div class="attr-body">
+          <span class="attr-index">05 / 06</span>
+          <span class="attr-cat-tag">History</span>
+          <h3>Thaba Bosiu</h3>
+          <div class="attr-rule"></div>
+          <p>Thaba Bosiu — "Mountain of the Night" — is the birthplace of the Basotho nation. King Moshoeshoe I chose this sandstone plateau as his fortress capital in 1824, and from here he successfully repelled Zulu, Boer, and British invaders for decades.</p>
+          <p>The flat-topped mountain rises 1,804m above sea level. A guided hike takes visitors past royal ruins, the original defensive walls, and the graves of Lesotho's founding royals. It is a place of profound historical weight and quiet dignity.</p>
+          <div class="attr-meta-row">
+            <span class="attr-meta-tag">📍 Near Maseru</span>
+            <span class="attr-meta-tag">🏛 Est. 1824</span>
+            <span class="attr-meta-tag">🥾 Guided Hike</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="attraction-entry flip fade-in">
+        <img src="images/Sehlabathebe.jpg" alt="Sehlabathebe National Park" class="attr-img" />
+        <div class="attr-body">
+          <span class="attr-index">06 / 06</span>
+          <span class="attr-cat-tag">Wilderness</span>
+          <h3>Sehlabathebe National Park</h3>
+          <div class="attr-rule"></div>
+          <p>Lesotho's first and oldest national park, Sehlabathebe is one of Southern Africa's best-kept wilderness secrets. Part of the uKhahlamba-Drakensberg UNESCO World Heritage Site, it is accessible only by 4x4 or on horseback.</p>
+          <p>The park's rolling highland plateaus, dramatic sandstone formations, and rock pools filled with endemic fish create a landscape unlike anywhere else in Africa. Eland, grey rhebok, and bearded vultures inhabit this remote, wind-scoured paradise.</p>
+          <div class="attr-meta-row">
+            <span class="attr-meta-tag">📍 Eastern Highlands</span>
+            <span class="attr-meta-tag">🌿 UNESCO Site</span>
+            <span class="attr-meta-tag">🦅 Wildlife Rich</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-mark" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+          </svg>
+          <div><span class="footer-name">Lesotho Travel</span><p>Your gateway to the Kingdom in the Sky.</p></div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h5 class="mono">Pages</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="stories.html">Travel Stories</a></li>
+              <li><a href="attractions.html">Attractions</a></li>
+              <li><a href="tips.html">Travel Tips</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2025 Lesotho Travel · BIWB 2212 – Limkokwing University</p>
+        <p class="mono footer-coords">29°30'S · 28°30'E</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('nav-mobile');
+    if (navToggle) navToggle.addEventListener('click', () => mobileNav.classList.toggle('open'));
+  </script>
+</body>
+</html>

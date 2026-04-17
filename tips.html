@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Tips | Lesotho – Kingdom in the Sky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .tips-page { background: var(--cream); padding: 90px 48px; }
+    .tips-page .section-inner { max-width: var(--max-w); margin: 0 auto; }
+
+    /* Season grid */
+    .season-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 2px; margin-bottom: 80px;
+    }
+    .season-card {
+      padding: 32px 24px; text-align: center;
+      background: var(--paper); border: 1px solid var(--rule);
+      transition: all 0.3s;
+    }
+    .season-card.best {
+      background: var(--ink); border-color: var(--ink);
+    }
+    .season-icon { font-size: 2.2rem; margin-bottom: 14px; display: block; }
+    .season-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.05rem; color: var(--ink); margin-bottom: 10px;
+    }
+    .season-card.best h4 { color: var(--cream); }
+    .season-card p { font-size: 0.82rem; color: var(--stone); line-height: 1.6; }
+    .season-card.best p { color: rgba(250,247,242,0.5); }
+    .season-label {
+      display: inline-block; margin-top: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.58rem; letter-spacing: 2px; text-transform: uppercase;
+      padding: 4px 12px;
+    }
+    .season-card.best .season-label { background: var(--copper); color: var(--cream); }
+    .season-card .season-label { background: var(--cream-deep); color: var(--stone); }
+
+    /* Tips table */
+    .tips-table-wrap {
+      overflow-x: auto; border: 1px solid var(--rule);
+      box-shadow: var(--shadow-sm); margin-bottom: 80px;
+    }
+    .tips-table {
+      width: 100%; border-collapse: collapse;
+      background: var(--paper);
+    }
+    .tips-table thead { background: var(--ink); }
+    .tips-table th {
+      padding: 16px 22px;
+      font-family: var(--font-mono);
+      font-size: 0.62rem; font-weight: 500; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--copper); text-align: left;
+    }
+    .tips-table td {
+      padding: 15px 22px; font-size: 0.88rem; color: var(--stone);
+      border-bottom: 1px solid var(--rule); vertical-align: top;
+    }
+    .tips-table tr:last-child td { border-bottom: none; }
+    .tips-table tr:nth-child(even) td { background: rgba(244,239,231,0.5); }
+    .tips-table td:first-child {
+      font-family: var(--font-mono); font-size: 0.72rem;
+      letter-spacing: 1px; color: var(--copper); white-space: nowrap; font-weight: 500;
+    }
+
+    /* Tip cards */
+    .tip-cards-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .tip-card {
+      background: var(--paper); border: 1px solid var(--rule);
+      padding: 32px; box-shadow: var(--shadow-sm);
+      border-top: 2px solid var(--rule);
+      transition: all 0.3s;
+    }
+    .tip-card:hover { border-top-color: var(--copper); transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .tip-icon { font-size: 1.8rem; margin-bottom: 16px; display: block; }
+    .tip-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1rem; color: var(--ink); margin-bottom: 10px;
+    }
+    .tip-card p { font-size: 0.85rem; color: var(--stone); line-height: 1.7; }
+
+    .section-divider { height: 1px; background: var(--rule); margin: 60px 0; }
+
+    @media (max-width: 900px) { .season-grid { grid-template-columns: 1fr 1fr; } .tip-cards-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .season-grid, .tip-cards-grid { grid-template-columns: 1fr; } .tips-page { padding: 60px 20px; } }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-mark" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+        </svg>
+        <span>Lesotho</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span class="nav-num">01</span>Home</a></li>
+        <li><a href="stories.html"><span class="nav-num">02</span>Stories</a></li>
+        <li><a href="attractions.html"><span class="nav-num">03</span>Attractions</a></li>
+        <li><a href="tips.html" class="active"><span class="nav-num">04</span>Travel Tips</a></li>
+        <li><a href="gallery.html"><span class="nav-num">05</span>Gallery</a></li>
+      </ul>
+      <div class="nav-coord mono">29°S · 28°E</div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"><span class="nav-num">01</span>Home</a>
+    <a href="stories.html"><span class="nav-num">02</span>Stories</a>
+    <a href="attractions.html"><span class="nav-num">03</span>Attractions</a>
+    <a href="tips.html"><span class="nav-num">04</span>Travel Tips</a>
+    <a href="gallery.html"><span class="nav-num">05</span>Gallery</a>
+  </div>
+
+  <div class="page-hero">
+    <img src="images/Sani -pass.jpg" alt="Lesotho travel" class="page-hero-bg" />
+    <div class="page-hero-content">
+      <span class="ph-label">Everything You Need to Know</span>
+      <h1>Travel Tips</h1>
+    </div>
+  </div>
+
+  <section class="tips-page">
+    <div class="section-inner">
+
+      <!-- Season -->
+      <span class="section-eyebrow">— Best Time to Visit</span>
+      <h2 class="section-title-serif">When Should You Go?</h2>
+      <div class="section-rule"></div>
+      <div class="season-grid">
+        <div class="season-card best">
+          <span class="season-icon">🌸</span>
+          <h4>Spring</h4>
+          <p>Sep–Nov. Wildflowers bloom, mild temperatures, excellent hiking conditions.</p>
+          <span class="season-label">Best Season</span>
+        </div>
+        <div class="season-card">
+          <span class="season-icon">☀️</span>
+          <h4>Summer</h4>
+          <p>Dec–Feb. Lush green landscapes and waterfalls at peak flow. Afternoon rain is common.</p>
+          <span class="season-label">Good</span>
+        </div>
+        <div class="season-card best">
+          <span class="season-icon">❄️</span>
+          <h4>Winter</h4>
+          <p>Jun–Aug. Snow in the highlands, perfect for Afriski. Cold, crisp, and crystal-clear views.</p>
+          <span class="season-label">Best Season</span>
+        </div>
+        <div class="season-card">
+          <span class="season-icon">🍂</span>
+          <h4>Autumn</h4>
+          <p>Mar–May. Golden landscapes, comfortable temperatures. Some high mountain passes may close.</p>
+          <span class="season-label">Fair</span>
+        </div>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <!-- Tips table -->
+      <span class="section-eyebrow">— Essential Information</span>
+      <h2 class="section-title-serif">Practical Travel Guide</h2>
+      <div class="section-rule"></div>
+      <div class="tips-table-wrap">
+        <table class="tips-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Information</th>
+              <th>Tip</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>🛂 Visas</td>
+              <td>Most nationalities (including South Africa, UK, EU, USA) get free 30-day entry on arrival.</td>
+              <td>Carry a valid passport; border crossings are straightforward.</td>
+            </tr>
+            <tr>
+              <td>💰 Currency</td>
+              <td>Lesotho Loti (LSL), pegged 1:1 to the South African Rand (ZAR).</td>
+              <td>Rand is accepted everywhere. Carry cash; ATMs are limited outside Maseru.</td>
+            </tr>
+            <tr>
+              <td>🚗 Getting There</td>
+              <td>Multiple border crossings from South Africa. Maseru Bridge is the main crossing near the capital.</td>
+              <td>Sani Pass requires a 4×4 vehicle. Minibus taxis link Maseru to South African cities.</td>
+            </tr>
+            <tr>
+              <td>🌡 Climate</td>
+              <td>Highland climate. Summers warm (15–25°C), winters cold with snow at altitude (−5°C+).</td>
+              <td>Layer up year-round — mountain weather changes quickly at elevation.</td>
+            </tr>
+            <tr>
+              <td>🗣 Language</td>
+              <td>Sesotho and English are both official languages.</td>
+              <td>Learn a few Sesotho phrases — locals deeply appreciate the gesture. "Kea leboha" = thank you.</td>
+            </tr>
+            <tr>
+              <td>🏥 Health</td>
+              <td>No mandatory vaccinations, but routine vaccines recommended. Altitude sickness possible at elevation.</td>
+              <td>Ascend gradually to avoid altitude sickness. Carry basic first aid.</td>
+            </tr>
+            <tr>
+              <td>📡 Connectivity</td>
+              <td>Mobile coverage in main towns. Rural areas have limited to no signal.</td>
+              <td>Download offline maps (Maps.me, Google Maps). Vodacom and Econet are main carriers.</td>
+            </tr>
+            <tr>
+              <td>🤝 Culture</td>
+              <td>Basotho culture values respect, greeting elders first, and community generosity (ubuntu).</td>
+              <td>Always greet before asking questions. Ask permission before photographing people.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section-divider"></div>
+
+      <!-- Quick tip cards -->
+      <span class="section-eyebrow">— Quick Tips</span>
+      <h2 class="section-title-serif">Before You Go</h2>
+      <div class="section-rule"></div>
+      <div class="tip-cards-grid">
+        <div class="tip-card fade-in">
+          <span class="tip-icon">🧥</span>
+          <h4>Pack Layers</h4>
+          <p>Even in summer, highland evenings are cool. A Basotho blanket makes an excellent souvenir and practical travel companion.</p>
+        </div>
+        <div class="tip-card fade-in">
+          <span class="tip-icon">🚙</span>
+          <h4>Get a 4×4</h4>
+          <p>Many of Lesotho's best attractions — Sani Pass, Sehlabathebe, remote villages — require a high-clearance 4×4 vehicle.</p>
+        </div>
+        <div class="tip-card fade-in">
+          <span class="tip-icon">💵</span>
+          <h4>Carry Cash</h4>
+          <p>ATMs are available in Maseru and major towns. Rural areas operate entirely on cash. South African Rand is universally accepted.</p>
+        </div>
+        <div class="tip-card fade-in">
+          <span class="tip-icon">📷</span>
+          <h4>Ask First</h4>
+          <p>Basotho people are warm and welcoming, but always ask permission before taking photographs — particularly of traditional dress and ceremonies.</p>
+        </div>
+        <div class="tip-card fade-in">
+          <span class="tip-icon">🐴</span>
+          <h4>Ride a Pony</h4>
+          <p>Horseback trekking on a Basotho pony is one of the most authentic and memorable experiences the kingdom offers. Book through a local guide.</p>
+        </div>
+        <div class="tip-card fade-in">
+          <span class="tip-icon">🌐</span>
+          <h4>Download Maps</h4>
+          <p>Mobile signal disappears quickly outside main towns. Download offline maps before you set out into the highlands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-mark" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+          </svg>
+          <div><span class="footer-name">Lesotho Travel</span><p>Your gateway to the Kingdom in the Sky.</p></div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h5 class="mono">Pages</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="stories.html">Travel Stories</a></li>
+              <li><a href="attractions.html">Attractions</a></li>
+              <li><a href="tips.html">Travel Tips</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2025 Lesotho Travel · BIWB 2212 – Limkokwing University</p>
+        <p class="mono footer-coords">29°30'S · 28°30'E</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('nav-mobile');
+    if (navToggle) navToggle.addEventListener('click', () => mobileNav.classList.toggle('open'));
+  </script>
+</body>
+</html>

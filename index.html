@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesotho — Kingdom in the Sky</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-mark" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+        </svg>
+        <span>Lesotho</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active"><span class="nav-num">01</span>Home</a></li>
+        <li><a href="stories.html"><span class="nav-num">02</span>Stories</a></li>
+        <li><a href="attractions.html"><span class="nav-num">03</span>Attractions</a></li>
+        <li><a href="tips.html"><span class="nav-num">04</span>Travel Tips</a></li>
+        <li><a href="gallery.html"><span class="nav-num">05</span>Gallery</a></li>
+      </ul>
+      <div class="nav-coord mono">29°S · 28°E</div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"><span class="nav-num">01</span>Home</a>
+    <a href="stories.html"><span class="nav-num">02</span>Stories</a>
+    <a href="attractions.html"><span class="nav-num">03</span>Attractions</a>
+    <a href="tips.html"><span class="nav-num">04</span>Travel Tips</a>
+    <a href="gallery.html"><span class="nav-num">05</span>Gallery</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-image-wrap">
+      <img src="images/Lesotho Mountains.jpg" alt="Lesotho Mountains" class="hero-img" />
+      <div class="hero-grain"></div>
+    </div>
+    <div class="hero-text-block">
+      <div class="hero-label mono">Africa · Elevation 1,400m+</div>
+      <h1 class="hero-headline">
+        <em>Kingdom</em><br>in the Sky
+      </h1>
+      <div class="hero-rule"></div>
+      <p class="hero-body">Encircled entirely by South Africa, Lesotho rises above the clouds — a sovereign nation built upon mountain, stone, and ancient culture.</p>
+      <div class="hero-cta-row">
+        <a href="stories.html" class="btn-solid">Read Stories</a>
+        <a href="attractions.html" class="mono text-link">Explore Attractions →</a>
+      </div>
+    </div>
+    <div class="hero-sidebar">
+      <div class="stat-block">
+        <span class="stat-val mono">3,482<span class="unit">m</span></span>
+        <span class="stat-key">Highest Peak</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-val mono">2,200<span class="unit">m</span></span>
+        <span class="stat-key">Lowest Point</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-val mono">30K<span class="unit">km²</span></span>
+        <span class="stat-key">Mountain Terrain</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint mono">↓ Scroll</div>
+    <div class="hero-badge-corner">
+      <svg viewBox="0 0 120 120" class="badge-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="circ" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/>
+        </defs>
+        <text font-size="10.5" fill="currentColor" font-family="IBM Plex Mono" letter-spacing="3.5">
+          <textPath href="#circ">KINGDOM IN THE SKY · AFRICA ·</textPath>
+        </text>
+      </svg>
+      <span class="badge-center">LS</span>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip">
+    <div class="strip-inner">
+      <div class="strip-label mono">— About Lesotho</div>
+      <div class="strip-grid">
+        <div class="strip-text">
+          <h2>The Only Nation Entirely Above <em>1,400 Metres</em></h2>
+          <p>Landlocked within South Africa, Lesotho is a geographic anomaly and a sovereign wonder. The Basotho people have sculpted a civilisation from raw stone and highland plateau, producing one of Africa's most distinctive cultures — the blanket, the pony, the songs of the mountain.</p>
+          <a href="attractions.html" class="mono text-link">Explore the Kingdom →</a>
+        </div>
+        <div class="strip-image-col">
+          <img src="images/Basotho-Tradition.jpg" alt="Basotho culture" />
+          <div class="img-caption mono">Basotho traditions — timeless &amp; alive</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features-editorial">
+    <div class="fe-inner">
+      <div class="fe-header">
+        <span class="mono fe-label">— Why Visit</span>
+        <h2>Six Reasons Lesotho<br>Stays <em>With You</em></h2>
+      </div>
+      <div class="fe-grid">
+        <div class="fe-card large fade-in" style="transition-delay:0s">
+          <div class="fe-num mono">01</div>
+          <div class="fe-icon">⛰</div>
+          <h3>Mountain Trekking</h3>
+          <p>Hike ridgelines untouched by mass tourism. The Drakensberg and Maluti ranges offer routes from gentle day walks to multi-day wilderness crossings.</p>
+        </div>
+        <div class="fe-card fade-in" style="transition-delay:0.08s">
+          <div class="fe-num mono">02</div>
+          <div class="fe-icon">🎭</div>
+          <h3>Living Basotho Culture</h3>
+          <p>Festivals, blankets, stick fights, and village stays — immerse yourself in one of Africa's most intact indigenous cultures.</p>
+        </div>
+        <div class="fe-card fade-in" style="transition-delay:0.16s">
+          <div class="fe-num mono">03</div>
+          <div class="fe-icon">💧</div>
+          <h3>Majestic Waterfalls</h3>
+          <p>Maletsunyane Falls plunges 192m — the highest single-drop in Africa. Stand at the edge, hear nothing but thunder.</p>
+        </div>
+        <div class="fe-card fade-in" style="transition-delay:0.24s">
+          <div class="fe-num mono">04</div>
+          <div class="fe-icon">🐴</div>
+          <h3>Basotho Pony Trails</h3>
+          <p>Ride across mountain passes on the sturdy Basotho pony — the original GPS of this highland kingdom.</p>
+        </div>
+        <div class="fe-card fade-in" style="transition-delay:0.32s">
+          <div class="fe-num mono">05</div>
+          <div class="fe-icon">⛷</div>
+          <h3>Africa's Ski Resort</h3>
+          <p>Afriski in the Maluti Mountains — the only ski destination south of Kilimanjaro. An improbably thrilling surprise.</p>
+        </div>
+        <div class="fe-card large-img fade-in" style="transition-delay:0.4s">
+          <img src="images/Maluti moutains.webp" alt="Maluti Mountains" />
+          <div class="fe-card-overlay">
+            <div class="fe-num mono">06</div>
+            <h3>Unspoiled Wilderness</h3>
+            <p>No crowds. No noise. Just plateaus, stars, and the sound of wind.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES — NEWSPAPER LAYOUT -->
+  <section class="stories-section">
+    <div class="stories-inner">
+      <div class="stories-masthead">
+        <div class="mono masthead-issue">Vol. I · 2025</div>
+        <h2>Voices from<br>the <em>Kingdom</em></h2>
+        <a href="stories.html" class="mono text-link">All Stories →</a>
+      </div>
+      <div class="stories-layout">
+        <article class="story-lead fade-in">
+          <div class="story-img-wrap">
+            <img src="images/Sani -pass.jpg" alt="Sani Pass" />
+            <span class="story-tag mono">Adventure</span>
+          </div>
+          <div class="story-content">
+            <h3>Conquering Sani Pass: A Journey to the Roof of Africa</h3>
+            <p>The ascent began before sunrise. Winding dirt roads carved into raw mountainside, each switchback revealing a view more dramatic than the last. At 2,874m, we stood at the highest border crossing in Africa — breathless in every sense.</p>
+            <div class="story-byline mono">Thabo Mokoena · March 2025 · 8 min</div>
+          </div>
+        </article>
+        <div class="story-column">
+          <article class="story-minor fade-in">
+            <img src="images/Maletsunyane _fall.webp" alt="Maletsunyane" />
+            <span class="story-tag mono">Nature</span>
+            <h3>Standing at the Edge of Maletsunyane Falls</h3>
+            <div class="story-byline mono">Palesa Ntšekhe · Feb 2025</div>
+          </article>
+          <div class="story-divider"></div>
+          <article class="story-minor fade-in">
+            <img src="images/Basotho-Blanket.jpg" alt="Basotho culture" />
+            <span class="story-tag mono">Culture</span>
+            <h3>A Night in a Basotho Village: Warmth Beyond the Blanket</h3>
+            <div class="story-byline mono">Sarah Kimani · Jan 2025</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <section class="pullquote-section">
+    <div class="pq-inner">
+      <div class="pq-line"></div>
+      <blockquote class="pq-text">
+        "Lesotho is the only country in the world that lies entirely above 1,400 metres. It is not a destination you stumble upon — it is one you seek, and one that changes you."
+      </blockquote>
+      <div class="pq-attr mono">— Lesotho Tourism Board</div>
+    </div>
+  </section>
+
+  <!-- ATTRACTION STRIP -->
+  <section class="attraction-teaser">
+    <div class="at-inner">
+      <div class="at-header">
+        <span class="mono at-label">— Top Attractions</span>
+        <h2>Places That Define <em>Lesotho</em></h2>
+      </div>
+      <div class="at-scroll-strip">
+        <div class="at-card fade-in" style="transition-delay:0s"><img src="images/Maletsunyane _fall.webp" alt="Maletsunyane Falls" /><div class="at-card-info"><span class="mono at-num">01</span><h4>Maletsunyane Falls</h4><p class="mono at-cat">Nature · Semonkong</p></div></div>
+        <div class="at-card fade-in" style="transition-delay:0.07s"><img src="images/Katse-dam.jpg" alt="Katse Dam" /><div class="at-card-info"><span class="mono at-num">02</span><h4>Katse Dam</h4><p class="mono at-cat">Engineering · Thaba-Tseka</p></div></div>
+        <div class="at-card fade-in" style="transition-delay:0.14s"><img src="images/Sani -pass.jpg" alt="Sani Pass" /><div class="at-card-info"><span class="mono at-num">03</span><h4>Sani Pass</h4><p class="mono at-cat">Adventure · Southern</p></div></div>
+        <div class="at-card fade-in" style="transition-delay:0.21s"><img src="images/AfriSki.jpg" alt="AfriSki" /><div class="at-card-info"><span class="mono at-num">04</span><h4>Afriski Resort</h4><p class="mono at-cat">Winter · Maluti Range</p></div></div>
+        <div class="at-card fade-in" style="transition-delay:0.28s"><img src="images/Thaba -Bosiu.jpg" alt="Thaba Bosiu" /><div class="at-card-info"><span class="mono at-num">05</span><h4>Thaba Bosiu</h4><p class="mono at-cat">History · Maseru</p></div></div>
+        <div class="at-card fade-in" style="transition-delay:0.35s"><img src="images/Sehlabathebe.jpg" alt="Sehlabathebe" /><div class="at-card-info"><span class="mono at-num">06</span><h4>Sehlabathebe Park</h4><p class="mono at-cat">Wilderness · Eastern</p></div></div>
+      </div>
+      <div class="at-cta-row">
+        <a href="attractions.html" class="btn-solid">View All Attractions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-mark" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+          </svg>
+          <div>
+            <span class="footer-name">Lesotho Travel</span>
+            <p>Your gateway to the Kingdom in the Sky.</p>
+          </div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h5 class="mono">Pages</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="stories.html">Travel Stories</a></li>
+              <li><a href="attractions.html">Attractions</a></li>
+              <li><a href="tips.html">Travel Tips</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5 class="mono">Highlights</h5>
+            <ul>
+              <li><a href="attractions.html">Maletsunyane Falls</a></li>
+              <li><a href="attractions.html">Sani Pass</a></li>
+              <li><a href="attractions.html">Katse Dam</a></li>
+              <li><a href="attractions.html">Afriski Resort</a></li>
+              <li><a href="attractions.html">Thaba Bosiu</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2025 Lesotho Travel · BIWB 2212 – Limkokwing University</p>
+        <p class="mono footer-coords">29°30'S · 28°30'E · 1,400m+</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const toggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('nav-mobile');
+
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    toggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
