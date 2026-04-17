@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Stories | Lesotho – Kingdom in the Sky</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .stories-page { background: var(--cream); padding: 80px 48px; }
+    .stories-page .section-inner { max-width: var(--max-w); margin: 0 auto; }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 60px;
+      margin-top: 60px;
+      align-items: start;
+    }
+    .blog-main { display: flex; flex-direction: column; gap: 56px; }
+    .blog-post {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.3s;
+    }
+    .blog-post:hover { box-shadow: var(--shadow-md); }
+    .blog-post-img { width: 100%; height: 360px; object-fit: cover; filter: saturate(0.8); }
+    .blog-post-body { padding: 40px; }
+    .blog-post-meta {
+      display: flex; gap: 16px; align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.62rem; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--stone-lt); margin-bottom: 20px; flex-wrap: wrap;
+    }
+    .blog-cat {
+      background: var(--copper);
+      color: var(--cream);
+      padding: 3px 10px;
+    }
+    .blog-post-body h2 {
+      font-family: var(--font-serif);
+      font-size: 1.7rem; color: var(--ink);
+      margin-bottom: 20px; line-height: 1.25; font-weight: 700;
+    }
+    .blog-post-body p {
+      font-family: var(--font-body);
+      font-size: 0.92rem; color: var(--stone);
+      line-height: 1.88; margin-bottom: 18px;
+    }
+    .blog-post-body blockquote {
+      border-left: 2px solid var(--copper);
+      margin: 28px 0; padding: 14px 24px;
+      background: rgba(181,98,42,0.05);
+      font-family: var(--font-serif);
+      font-size: 1.1rem; color: var(--ink); font-style: italic;
+      line-height: 1.6;
+    }
+    .read-more {
+      display: inline-block; margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--copper); border-bottom: 1px solid var(--copper);
+      padding-bottom: 2px; transition: all 0.3s;
+    }
+    .read-more:hover { color: var(--copper-lt); border-color: var(--copper-lt); }
+
+    /* Sidebar */
+    .blog-sidebar { display: flex; flex-direction: column; gap: 32px; position: sticky; top: 90px; }
+    .sidebar-widget {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sidebar-widget h4 {
+      font-family: var(--font-mono);
+      font-size: 0.62rem; font-weight: 500; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--copper); margin-bottom: 20px;
+    }
+    .recent-post {
+      display: flex; gap: 14px;
+      padding: 14px 0; border-bottom: 1px solid var(--rule);
+      align-items: flex-start;
+    }
+    .recent-post:last-child { border-bottom: none; }
+    .recent-post img { width: 64px; height: 56px; object-fit: cover; flex-shrink: 0; filter: saturate(0.7); }
+    .recent-post h5 {
+      font-family: var(--font-serif);
+      font-size: 0.85rem; color: var(--ink); margin-bottom: 4px; line-height: 1.3;
+    }
+    .recent-post small { font-family: var(--font-mono); font-size: 0.6rem; color: var(--stone-lt); }
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      padding: 5px 14px;
+      border: 1px solid var(--rule);
+      font-family: var(--font-mono);
+      font-size: 0.62rem; letter-spacing: 1px;
+      color: var(--stone); cursor: default;
+      transition: all 0.25s;
+    }
+    .tag:hover { border-color: var(--copper); color: var(--copper); }
+    .sidebar-cta {
+      background: var(--ink) !important;
+      border-color: var(--ink) !important;
+    }
+    .sidebar-cta h4 { color: var(--copper) !important; }
+    .sidebar-cta p { font-size: 0.85rem; color: rgba(250,247,242,0.5); line-height: 1.7; margin-bottom: 20px; }
+    @media (max-width: 1024px) { .blog-grid { grid-template-columns: 1fr; } .blog-sidebar { position: static; } }
+    @media (max-width: 768px) { .stories-page { padding: 60px 20px; } }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg class="logo-mark" viewBox="0 0 36 36" fill="none">
+          <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+        </svg>
+        <span>Lesotho</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span class="nav-num">01</span>Home</a></li>
+        <li><a href="stories.html" class="active"><span class="nav-num">02</span>Stories</a></li>
+        <li><a href="attractions.html"><span class="nav-num">03</span>Attractions</a></li>
+        <li><a href="tips.html"><span class="nav-num">04</span>Travel Tips</a></li>
+        <li><a href="gallery.html"><span class="nav-num">05</span>Gallery</a></li>
+      </ul>
+      <div class="nav-coord mono">29°S · 28°E</div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html"><span class="nav-num">01</span>Home</a>
+    <a href="stories.html"><span class="nav-num">02</span>Stories</a>
+    <a href="attractions.html"><span class="nav-num">03</span>Attractions</a>
+    <a href="tips.html"><span class="nav-num">04</span>Travel Tips</a>
+    <a href="gallery.html"><span class="nav-num">05</span>Gallery</a>
+  </div>
+
+  <div class="page-hero">
+    <img src="images/Lesotho Mountains.jpg" alt="Lesotho landscape" class="page-hero-bg" />
+    <div class="page-hero-content">
+      <span class="ph-label">Vol. I · 2025 · True Stories from the Kingdom</span>
+      <h1>Travel Stories</h1>
+    </div>
+  </div>
+
+  <section class="stories-page">
+    <div class="section-inner">
+      <div class="blog-grid">
+        <main class="blog-main">
+
+          <article class="blog-post fade-in">
+            <img src="images/Sani -pass.jpg" alt="Sani Pass" class="blog-post-img" />
+            <div class="blog-post-body">
+              <div class="blog-post-meta">
+                <span class="blog-cat">Adventure</span>
+                <span>March 15, 2025</span>
+                <span>Thabo Mokoena</span>
+                <span>8 min read</span>
+              </div>
+              <h2>Conquering Sani Pass: A Journey to the Roof of Africa</h2>
+              <p>The alarm rang at 4:30am in Underberg, South Africa. I groaned, considered rolling over — and then remembered: today was the day I'd drive Sani Pass. The notorious road that climbs from KwaZulu-Natal's foothills to the Lesotho highlands, crossing at 2,874 metres above sea level — the highest border crossing in Africa.</p>
+              <blockquote>"The view from the summit wasn't just a panorama. It was a moment of pure, humbling silence — the kind that reminds you how small you are, and how beautiful that smallness can be."</blockquote>
+              <p>The road itself is a 9-kilometre dirt track with 16 sharp hairpin bends, accessible only by 4x4. Each switchback revealed a view more dramatic than the last — layers of ancient sandstone, cascading waterfalls, valleys stretching endlessly into the morning mist. At the top, we crossed into Lesotho and stopped at the Sani Mountain Lodge — reportedly the highest pub in Africa.</p>
+              <p>For any adventure traveller, Sani Pass is non-negotiable. It is raw, untamed Africa — and Lesotho reveals herself here in all her glory.</p>
+              <a href="#" class="read-more">Continue Reading →</a>
+            </div>
+          </article>
+
+          <article class="blog-post fade-in">
+            <img src="images/Maletsunyane _fall.webp" alt="Maletsunyane Falls" class="blog-post-img" />
+            <div class="blog-post-body">
+              <div class="blog-post-meta">
+                <span class="blog-cat">Nature</span>
+                <span>February 8, 2025</span>
+                <span>Palesa Ntšekhe</span>
+                <span>5 min read</span>
+              </div>
+              <h2>Standing at the Edge: Maletsunyane Falls and the Sound of Eternity</h2>
+              <p>You hear it before you see it. A low, thunderous growl rising from the gorge that grows louder with every step across the rocky plateau. And then — suddenly — the earth opens up. The Maletsunyane River vanishes over the edge of a 192-metre cliff, plunging in a continuous white column into the dark gorge below.</p>
+              <blockquote>"Standing at the rim, I understood why the Basotho believe this place holds ancestral spirits. The falls demand reverence."</blockquote>
+              <p>Located near the village of Semonkong — meaning "Place of Smoke" — the falls are named after the river that feeds them. The mist created by the impact below drifts upwards like smoke, turning the air cool and silver. For the truly adventurous, Semonkong Lodge offers abseil experiences down the face — the longest commercially operated abseil in the world at 204 metres.</p>
+              <a href="#" class="read-more">Continue Reading →</a>
+            </div>
+          </article>
+
+          <article class="blog-post fade-in">
+            <img src="images/Basotho-Tradition.jpg" alt="Basotho village life" class="blog-post-img" />
+            <div class="blog-post-body">
+              <div class="blog-post-meta">
+                <span class="blog-cat">Culture</span>
+                <span>January 22, 2025</span>
+                <span>Sarah Kimani</span>
+                <span>6 min read</span>
+              </div>
+              <h2>A Night in a Basotho Village: Warmth Beyond the Blanket</h2>
+              <p>When my guide Tšepiso suggested I spend a night with his family in their village outside Morija, I hesitated. I was a city girl from Nairobi — would I know how to behave, what to say, how to fit into a world so different from my own? He smiled and said simply: "They will take care of you."</p>
+              <blockquote>"The blanket was heavy, patterned, and warm. But it was Mantoa's quiet kindness that truly enveloped me that evening."</blockquote>
+              <p>We ate papa — a stiff maize porridge — with moroho (wild spinach) and slow-cooked goat. Afterwards, the elders shared stories around the fire, and though I understood little Sesotho, Tšepiso translated with patient care. By the time I slept under a sky blazing with stars, I understood something that no guidebook could teach me about Lesotho.</p>
+              <a href="#" class="read-more">Continue Reading →</a>
+            </div>
+          </article>
+
+        </main>
+
+        <aside class="blog-sidebar">
+          <div class="sidebar-widget">
+            <h4>Recent Posts</h4>
+            <div class="recent-post">
+              <img src="images/Sani -pass.jpg" alt="" />
+              <div><h5>Conquering Sani Pass</h5><small>March 15, 2025</small></div>
+            </div>
+            <div class="recent-post">
+              <img src="images/Maletsunyane _fall.webp" alt="" />
+              <div><h5>Maletsunyane Falls</h5><small>February 8, 2025</small></div>
+            </div>
+            <div class="recent-post">
+              <img src="images/Basotho-Tradition.jpg" alt="" />
+              <div><h5>Night in a Basotho Village</h5><small>January 22, 2025</small></div>
+            </div>
+          </div>
+          <div class="sidebar-widget">
+            <h4>Categories</h4>
+            <div class="tag-cloud">
+              <span class="tag">Adventure</span>
+              <span class="tag">Culture</span>
+              <span class="tag">Nature</span>
+              <span class="tag">Mountains</span>
+              <span class="tag">Waterfalls</span>
+              <span class="tag">Wildlife</span>
+              <span class="tag">Food</span>
+              <span class="tag">People</span>
+              <span class="tag">Hiking</span>
+              <span class="tag">History</span>
+            </div>
+          </div>
+          <div class="sidebar-widget sidebar-cta">
+            <h4>Plan Your Visit</h4>
+            <p>Ready to experience Lesotho yourself? Check our travel tips guide for everything you need.</p>
+            <a href="tips.html" class="btn-solid">Travel Tips →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-mark" viewBox="0 0 36 36" fill="none">
+            <polygon points="18,2 34,32 2,32" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <polygon points="18,9 28,28 8,28" stroke="currentColor" stroke-width="1" fill="none" opacity="0.5"/>
+          </svg>
+          <div>
+            <span class="footer-name">Lesotho Travel</span>
+            <p>Your gateway to the Kingdom in the Sky.</p>
+          </div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h5 class="mono">Pages</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="stories.html">Travel Stories</a></li>
+              <li><a href="attractions.html">Attractions</a></li>
+              <li><a href="tips.html">Travel Tips</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2025 Lesotho Travel · BIWB 2212 – Limkokwing University</p>
+        <p class="mono footer-coords">29°30'S · 28°30'E</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('nav-mobile');
+    if (navToggle) navToggle.addEventListener('click', () => mobileNav.classList.toggle('open'));
+  </script>
+</body>
+</html>
